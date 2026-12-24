@@ -1,0 +1,6 @@
+data/*.txt
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+data/*.xlsx
